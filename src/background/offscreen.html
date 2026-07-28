@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Copy Link Text — clipboard</title>
+  </head>
+  <body>
+    <!-- Invisible helper document: writes to the clipboard on behalf of the
+         service worker (context-menu & keyboard-shortcut copies). -->
+    <textarea id="sink" aria-hidden="true"></textarea>
+    <script type="module" src="./offscreen.ts"></script>
+  </body>
+</html>
